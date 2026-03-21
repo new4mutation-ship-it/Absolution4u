@@ -1,0 +1,6 @@
+flask
+pandas
+openai
+PyPDF2
+gunicorn
+
